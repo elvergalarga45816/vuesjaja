@@ -1,0 +1,196 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #ffffff;
+    color: #35495e;
+}
+
+header {
+    background: #34495e;
+    padding: 20px 8%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    color: #42b883;
+    font-size: 30px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #42b883;
+}
+
+.inicio {
+    min-height: 450px;
+    background: linear-gradient(120deg, #42b883, #35495e);
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 60px 8%;
+    color: white;
+}
+
+.contenido {
+    max-width: 500px;
+}
+
+.contenido h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.contenido p {
+    font-size: 19px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.boton {
+    display: inline-block;
+    background: white;
+    color: #35495e;
+    padding: 13px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.boton:hover {
+    background: #35495e;
+    color: white;
+}
+
+.imagen {
+    width: 300px;
+    min-height: 200px;
+}
+
+.imagen img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+.seccion {
+    padding: 65px 10%;
+    text-align: center;
+}
+
+.seccion h2 {
+    font-size: 32px;
+    color: #42b883;
+    margin-bottom: 25px;
+}
+
+.seccion p {
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 850px;
+    margin: auto;
+}
+
+.fondo {
+    background: #f1f8f5;
+}
+
+.tarjetas {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.tarjeta {
+    background: white;
+    width: 250px;
+    padding: 30px 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.tarjeta:hover {
+    transform: translateY(-8px);
+}
+
+.tarjeta h3 {
+    color: #35495e;
+    margin-bottom: 15px;
+}
+
+.tarjeta p {
+    font-size: 15px;
+}
+
+.espacio-imagen {
+    width: 80%;
+    max-width: 600px;
+    height: 220px;
+    border: 2px dashed #42b883;
+    border-radius: 15px;
+    margin: 30px auto 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #42b883;
+}
+
+footer {
+    background: #34495e;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    line-height: 1.8;
+}
+
+@media (max-width: 700px) {
+    nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .inicio {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .contenido h1 {
+        font-size: 35px;
+    }
+
+    .tarjeta {
+        width: 100%;
+    }
+}
